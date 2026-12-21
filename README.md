@@ -3,7 +3,7 @@
     width="25"
     alt=""
   />
-  Vulcan Template
+  Vulcan Documentation &amp; Website
 </h1>
 
 <p align="center">
@@ -12,89 +12,109 @@
     /></a>
 </p>
 
-**Vulcan Template** is the starting point for new repositories in
-[The Vulcan Framework](https://github.com/The-Vulcan-Framework).
-It provides shared Git settings, editor conventions, and GitHub review rules
-for Rust crates, applications, tooling, and documentation projects.
+<p align="center">
+  <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io">
+    <img src="https://img.shields.io/github/created-at/The-Vulcan-Framework/the-vulcan-framework.github.io?style=flat&amp;logo=github&amp;label=created&amp;labelColor=30363d" alt="Repository creation date" />
+  </a>
+  <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/commits/master/">
+    <img src="https://img.shields.io/github/last-commit/The-Vulcan-Framework/the-vulcan-framework.github.io/master?style=flat&amp;logo=github&amp;labelColor=30363d" alt="Last commit on master" />
+  </a>
+  <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/graphs/commit-activity">
+    <img src="https://img.shields.io/github/commit-activity/m/The-Vulcan-Framework/the-vulcan-framework.github.io/master?style=flat&amp;logo=github&amp;label=commits&amp;labelColor=30363d" alt="Monthly commit activity" />
+  </a>
+  <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/The-Vulcan-Framework/the-vulcan-framework.github.io?style=flat&amp;logo=github&amp;labelColor=30363d" alt="Repository contributors" />
+  </a>
+<a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/">
+    <img src="https://img.shields.io/github/languages/count/The-Vulcan-Framework/the-vulcan-framework.github.io?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAtOTYwIDk2MCA5NjAiIHdpZHRoPSIyNHB4IiBmaWxsPSIjOTU5ZGE1Ij48cGF0aCBkPSJNMzIwLTI0MCA4MC00ODBsMjQwLTI0MCA1NyA1Ny0xODQgMTg0IDE4MyAxODMtNTYgNTZabTMyMCAwLTU3LTU3IDE4NC0xODQtMTgzLTE4MyA1Ni01NiAyNDAgMjQwLTI0MCAyNDBaIi8+PC9zdmc+&logoColor=959da5&label=language%20count&labelColor=31373e"
+      alt="GitHub language count"
+  /></a>
+  <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/">
+    <img src="https://img.shields.io/github/languages/top/The-Vulcan-Framework/the-vulcan-framework.github.io?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAtOTYwIDk2MCA5NjAiIHdpZHRoPSIyNHB4IiBmaWxsPSIjOTU5ZGE1Ij48cGF0aCBkPSJNMzIwLTI0MCA4MC00ODBsMjQwLTI0MCA1NyA1Ny0xODQgMTg0IDE4MyAxODMtNTYgNTZabTMyMCAwLTU3LTU3IDE4NC0xODQtMTgzLTE4MyA1Ni01NiAyNDAgMjQwLTI0MCAyNDBaIi8+PC9zdmc+&logoColor=959da5&label=top%20language&labelColor=31373e"
+      alt="GitHub top language"
+  /></a>
+  <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/actions">
+    <img src="https://img.shields.io/github/deployments/The-Vulcan-Framework/the-vulcan-framework.github.io/github-pages?style=flat&amp;logo=github&amp;label=pages%20deployment&amp;labelColor=30363d" alt="GitHub Pages deployment status" />
+  </a>
+  <a href="https://the-vulcan-framework.github.io/">
+    <img src="https://img.shields.io/website?down_message=offline&up_message=online&url=https%3A%2F%2Fthe-vulcan-framework.github.io%2F?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAtOTYwIDk2MCA5NjAiIHdpZHRoPSIyNHB4IiBmaWxsPSIjOTU5ZGE1Ij48cGF0aCBkPSJNNDgwLTgwcS04MyAwLTE1Ni0zMS41VDE5Ny0xOTdxLTU0LTU0LTg1LjUtMTI3VDgwLTQ4MHEwLTgzIDMxLjUtMTU2VDE5Ny03NjNxNTQtNTQgMTI3LTg1LjVUNDgwLTg4MHE4MyAwIDE1NiAzMS41VDc2My03NjNxNTQgNTQgODUuNSAxMjdUODgwLTQ4MHEwIDgzLTMxLjUgMTU2VDc2My0xOTdxLTU0IDU0LTEyNyA4NS41VDQ4MC04MFptMC04MHExMzQgMCAyMjctOTN0OTMtMjI3cTAtNy0uNS0xNC41VDc5OS01MDdxLTUgMjktMjcgNDh0LTUyIDE5aC04MHEtMzMgMC01Ni41LTIzLjVUNTYwLTUyMHYtNDBINDAwdi04MHEwLTMzIDIzLjUtNTYuNVQ0ODAtNzIwaDQwcTAtMjMgMTIuNS00MC41VDU2My03ODlxLTIwLTUtNDAuNS04dC00Mi41LTNxLTEzNCAwLTIyNyA5M3QtOTMgMjI3aDIwMHE2NiAwIDExMyA0N3Q0NyAxMTN2NDBINDAwdjExMHEyMCA1IDM5LjUgNy41VDQ4MC0xNjBaIi8+PC9zdmc+&logoColor=959da5&label=website&labelColor=31373e"
+      alt="Website status"
+  /></a>
+</p>
+
+This repository hosts the [official website](https://the-vulcan-framework.github.io/)
+for **The Vulcan Framework**. It hosts shared visual resources and serves as the
+home for Vulcan’s growing documentation.
 
 ---
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Getting Started
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> About Vulcan
 
-1. Select **Use this template** → **Create a new repository** on GitHub.
-2. Choose the owner, name, and visibility for the new repository.
-3. Review [CODEOWNERS](./.github/CODEOWNERS) and confirm that each listed team has write access.
-4. Check that the [license](./LICENSE) matches the project edition before adding code.
-5. Write a project README with setup instructions and a working example. Check the template reuse terms below before adapting existing files.
+**Vulcan** is a modular Rust framework for building HTTP services,
+command-line tools, desktop applications, and background workers.
 
-### Rust projects
+Its architecture separates application logic from the interfaces that invoke it.
+For example, an HTTP endpoint and a command-line tool can call the same
+inventory service. Each adapter handles its own input and output, while the
+service applies the same stock rules in both cases.
 
-For a new library, run the following command from the root of the cloned repository.
-Replace `vulcan-example` with the crate name.
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Repository Purpose
 
-```sh
-cargo init --lib --edition 2024 --name vulcan-example .
-```
+The site is being developed as a starting point for exploring
+[The Vulcan Framework](https://github.com/The-Vulcan-Framework) and its repositories.
+Work on the site focuses on three areas.
 
-For an executable, use `--bin` in place of `--lib`. Set `rust-version = "1.85.0"`
-under `[package]` in `Cargo.toml` and use the stable Rust toolchain for development.
+- **Guides and examples** show how to choose components and use them together.
+- **Architecture references** to explain the six layers of Vulcan, their responsibilities,
+  and which dependencies each layer permits.
+- **Shared resources** give repository maintainers a common source for icons,
+  logos, and other visuals used in documentation.
 
-```sh
-cargo fmt --all -- --check
-cargo clippy --all-targets -- -D warnings
-cargo test
-cargo doc --no-deps
-```
+GitHub Pages publishes the site at **[the-vulcan-framework.github.io](https://the-vulcan-framework.github.io/)**.
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" />Repository Structure
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Community
 
-This repository provides a standardized foundation for projects
-within The Vulcan Framework ecosystem.
+[![Watchers](https://img.shields.io/github/watchers/The-Vulcan-Framework/the-vulcan-framework.github.io?style=social)](https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/watchers)
+[![Stars](https://img.shields.io/github/stars/The-Vulcan-Framework/the-vulcan-framework.github.io?style=social)](https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/stargazers)
+[![Forks](https://img.shields.io/github/forks/The-Vulcan-Framework/the-vulcan-framework.github.io?style=social)](https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io/forks)
 
-It includes shared configuration files that establish consistent
-coding conventions, formatting rules, version control settings,
-and repository management practices.
+The Vulcan Framework welcomes community participation, feedback,
+and contributions across its ecosystem.
 
-The repository structure is organized around the following principles:
+- Review our [Code of Conduct](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/CODE_OF_CONDUCT.md)
+  to understand the standards of behavior expected within our community.
+- Read our [Contributing Guidelines](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/CONTRIBUTING.md)
+  to learn how to contribute to the project.
+- Follow our [Security Policy](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/SECURITY.md)
+  to responsibly report security vulnerabilities.
+- Explore our [Governance Model](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/GOVERNANCE.md)
+  to understand organizational roles, responsibilities, decision-making,
+  the RFC process, and release management.
 
-- **Consistency** – Maintain uniform conventions across all repositories.
-- **Modularity** – Encourage independent, reusable, and well-defined components.
-- **Separation of Concerns** – Keep implementation, configuration,
-  documentation, and resources clearly separated.
-- **Maintainability** – Promote a predictable structure that simplifies
-  development, testing, and long-term maintenance.
-- **Governance** – Define clear ownership, review responsibilities,
-  and contribution guidelines.
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Authors and Contributors
 
-The actual directory structure may vary depending on the purpose,
-architectural layer, and requirements of each project.
+The Vulcan Framework is developed and maintained through the collective
+efforts of its teams and individual contributors.
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Architecture
+- See [Authors](./.github/AUTHORS.md) for information about the teams,
+  their responsibilities, and project maintenance.
+- See [Contributors](./.github/CONTRIBUTORS.md) for information about
+  individual contributions and community involvement.
 
-Vulcan organizes components into six layers, from **Standard** and **Foundation**
-through **Runtime**, **Capability**, and **Adapter** to **Application**.
+The [CODEOWNERS](./.github/CODEOWNERS) file lists reviewers by path.
 
-Keep dependencies within the same layer or point them toward lower layers.
-Avoid cycles. For example, an HTTP adapter can call a reusable capability
-without requiring that capability to know about HTTP.
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Brand & Trademark
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Documentation
+The Vulcan Framework maintains a consistent visual identity across
+all official projects, repositories, and documentation.
 
-Describe the project's public API and include examples close to the code.
-For Rust crates, use Rustdoc and run `cargo test --doc` to check documentation examples.
-
-See [Authors](./.github/AUTHORS.md) for team responsibilities and
-[Contributors](./.github/CONTRIBUTORS.md) for contribution guidance.
+- Refer to our [Brand Guidelines](https://github.com/The-Vulcan-Framework/.github/blob/master/BRAND.md)
+  for the correct use of logos, icons, colors, typography, and other
+  visual identity elements.
+- Review our [Trademark Policy](https://github.com/The-Vulcan-Framework/.github/blob/master/TRADEMARK.md)
+  for permitted uses of the Vulcan name, trademarks, and associated branding.
 
 ## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> License
 
-This repository is licensed under the **Vulcan Framework License 1.0**.
-
-The license permits personal and commercial use, subject to its
-terms and conditions.
-
-Certain configuration files included in the official Vulcan Template
-may be modified and redistributed in accordance with Section 5
-of the license.
-
-For more details, see the full [LICENSE](./LICENSE).
+The [Vulcan Framework License 1.0](./LICENSE) covers this repository.
+The current text is a draft for legal review and does not expressly grant trademark rights.
