@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="87 16 82 166"
+     role="img"
+     aria-labelledby="vulcan-icon-title">
+  <title id="vulcan-icon-title">Vulcan Icon</title>
+
+  <style>
+    .primary {
+      fill: var(--vulcan-primary, #000000);
+    }
+
+    .accent {
+      fill: var(--vulcan-accent, #FF5722);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .primary {
+        fill: var(--vulcan-primary, #FFFFFF);
+      }
+    }
+  </style>
+
+  <path class="primary"
+        d="m87 91 24 10 17 32 17-32 24-10-41 91Z"
+  />
+  <path class="accent"
+        d="m128 16 15 31-15 31-15-31Z"
+  />
+  <path class="accent"
+        d="m88 43 21 17 3 24-21-17Zm80 0-3 24-21 17 3-24Z"
+  />
+</svg>
