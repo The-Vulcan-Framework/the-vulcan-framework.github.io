@@ -1,0 +1,128 @@
+Vulcan Framework License 1.0
+Draft for legal review
+
+Copyright (c) 2026 The Vulcan Framework
+
+1. Scope
+
+"Licensor" means each copyright holder offering material under this
+License, solely to the extent of that holder's rights. "Material" means
+the code, documentation, configuration and other files supplied under
+this License. "Vulcan" means the framework and its components. Separately
+licensed material, including third-party dependencies, remains subject
+to its own terms.
+
+An "Application" is a product or service you develop that provides
+substantial functionality of its own beyond making Vulcan available.
+It may include independently written extensions that use public APIs.
+A repackaged framework, development kit or wrapper whose primary purpose
+is to expose Vulcan for reuse is not an Application.
+
+2. Permitted use
+
+Subject to these terms, Licensor grants you a worldwide, non-exclusive,
+royalty-free copyright license for the duration of copyright to download,
+copy internally, inspect, test and use the Material for personal, research
+and commercial purposes. You may compile, link and run unmodified Vulcan,
+use documented configuration options and write independent extensions.
+Ordinary build transformations, including optimization, static linking
+and generation of code by unmodified Vulcan tools, are permitted.
+
+You may develop, host, license, sell and distribute Applications under
+terms of your choice, including proprietary terms. You may operate them
+as paid hosted services. You retain your rights in your own work.
+
+3. Distribution with Applications
+
+You may reproduce and distribute Vulcan in compiled form only as an
+integral part of an Application, including runtime libraries needed by
+that Application. You may charge for the Application and use distributors
+to deliver it under these conditions. Include a complete copy of this
+License and preserve applicable copyright and attribution notices in the
+distribution, for example in a third-party notices file. Your terms must
+not purport to replace this License for the Material.
+
+Each recipient receives rights to the Material directly from Licensor
+under this License. For source distributions, refer users to the official
+Vulcan packages or repositories instead of bundling Vulcan source.
+You may copy this License verbatim to provide the required notices.
+
+4. Restrictions
+
+Except as expressly permitted here or by mandatory law, you may not:
+
+(a) modify, translate, patch or create derivative works of the Material,
+    even for private use, or distribute modified versions;
+(b) redistribute, sublicense, rent, sell or otherwise supply the Material
+    on its own, in source or compiled form, free of charge or for a fee;
+(c) rebrand the Material or offer it as a competing or substitute
+    framework, library distribution, template collection or hosted
+    framework service; or
+(d) remove or obscure copyright, license or attribution notices.
+
+These restrictions do not limit independently written code that uses
+Vulcan through its public interfaces. A separate written authorization
+from the relevant rights holders is required for additional permissions.
+
+5. Limited permission for template configuration files
+
+As an exception to section 4, you may copy, modify and distribute
+the following configuration files as part of your own projects,
+including commercial projects.
+
+This permission applies exclusively to files supplied under this
+License in the official Vulcan Template repository:
+
+https://github.com/The-Vulcan-Framework/Vulcan-Template
+
+The following files are covered by this permission, where present
+at the root of the original template repository:
+
+- .editorconfig
+- .gitattributes
+- .gitignore
+- .rustfmt.toml
+- rustfmt.toml
+- clippy.toml
+- rust-toolchain.toml
+
+Keep a copy of this License and applicable notices with those files.
+Identify the files covered by this License and mark changed files
+or list the changes in an accompanying notice.
+
+You may place the notice and License in a licenses directory.
+You retain all rights to your own original work.
+
+This permission does not allow distribution of a standalone
+template or template product.
+
+It does not extend to Vulcan framework implementation code,
+branding, trademarks, this License or unrelated files sharing
+the same names.
+
+6. Platforms, rights and contributions
+
+Nothing here limits rights granted independently by applicable hosting
+terms, including viewing and forking public repositories on GitHub, or
+rights that cannot lawfully be excluded. No trademark rights or patent
+license are expressly granted. You may accurately identify Vulcan as a
+dependency without suggesting endorsement. All ungranted rights are
+reserved. You may report issues and suggest changes. This License does
+not grant permission to modify Vulcan to prepare a patch.
+
+7. Termination
+
+Your permissions terminate if you violate these terms and fail to cure
+the violation within 30 days after receiving written notice. On termination
+you must stop exercising the licensed rights. Compliant recipients retain
+their independently granted rights. Sections 4, 6 and 8 survive termination.
+
+8. Warranty and liability
+
+To the fullest extent permitted by applicable law, the Material is
+provided "as is", without warranties of any kind, express or implied,
+including merchantability, fitness for a particular purpose and
+non-infringement. To the fullest extent permitted by applicable law,
+Licensor is not liable for claims, losses or damages arising from the
+Material or its use, under any theory of liability. Nothing here excludes
+or limits liability where doing so is prohibited by law.

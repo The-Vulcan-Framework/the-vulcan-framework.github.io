@@ -1,0 +1,77 @@
+# Repository-wide fallback
+* @The-Vulcan-Framework/maintainers
+
+# GitHub configuration
+/.github/ @The-Vulcan-Framework/maintainers
+
+# Repository ownership
+/.github/CODEOWNERS @The-Vulcan-Framework/admin-team
+
+# Continuous integration and delivery
+/.github/workflows/ @The-Vulcan-Framework/ci-cd-maintainers
+/.github/actions/ @The-Vulcan-Framework/ci-cd-maintainers
+
+# Dependency management
+/.github/dependabot.yml @The-Vulcan-Framework/security-team
+
+# Issue and pull request templates
+/.github/ISSUE_TEMPLATE/ @The-Vulcan-Framework/triage-team
+/.github/PULL_REQUEST_TEMPLATE/ @The-Vulcan-Framework/maintainers
+/.github/PULL_REQUEST_TEMPLATE.md @The-Vulcan-Framework/maintainers
+
+# Project configuration
+/.editorconfig @The-Vulcan-Framework/maintainers
+/.gitattributes @The-Vulcan-Framework/maintainers
+/.gitignore @The-Vulcan-Framework/maintainers
+
+# Rust configuration
+/.cargo/ @The-Vulcan-Framework/maintainers
+/.rustfmt.toml @The-Vulcan-Framework/maintainers
+/clippy.toml @The-Vulcan-Framework/maintainers
+/rust-toolchain.toml @The-Vulcan-Framework/maintainers
+
+# Package management
+/Cargo.toml @The-Vulcan-Framework/maintainers
+/Cargo.lock @The-Vulcan-Framework/security-team
+/deny.toml @The-Vulcan-Framework/security-team
+
+# Source code
+/src/ @The-Vulcan-Framework/dev-team
+
+# Testing and quality assurance
+/tests/ @The-Vulcan-Framework/quality-assurance-team
+/benches/ @The-Vulcan-Framework/quality-assurance-team
+
+# Documentation
+/docs/ @The-Vulcan-Framework/documentation-guides-team
+/examples/ @The-Vulcan-Framework/documentation-guides-team
+/README.md @The-Vulcan-Framework/documentation-guides-team
+
+# Design and visual identity
+/resources/ @The-Vulcan-Framework/design-team
+
+# Release management
+/.github/SUPPORTED_VERSIONS.md @The-Vulcan-Framework/release-managers
+/CHANGELOG.md @The-Vulcan-Framework/release-managers
+
+# Security
+/.github/SECURITY.md @The-Vulcan-Framework/security-team
+
+# Community and contribution
+/.github/CONTRIBUTING.md @The-Vulcan-Framework/community-support-team
+/.github/CONTRIBUTORS.md @The-Vulcan-Framework/community-support-team
+/.github/CODE_OF_CONDUCT.md @The-Vulcan-Framework/community-support-team
+
+# Governance
+/.github/AUTHORS.md @The-Vulcan-Framework/admin-team
+
+# Funding and sponsorship
+/.github/FUNDING.yml @The-Vulcan-Framework/admin-team
+
+# Community and contribution
+/.github/SUPPORT.md @The-Vulcan-Framework/community-support-team
+/.github/CONTRIBUTORS.md @The-Vulcan-Framework/community-support-team
+
+# Licensing and legal compliance
+/LICENSE @The-Vulcan-Framework/legal-team
+/NOTICE @The-Vulcan-Framework/legal-team
