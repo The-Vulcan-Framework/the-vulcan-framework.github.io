@@ -3,14 +3,11 @@
     width="25"
     alt=""
   />
-  Vulcan Documentation &amp; Website
-</h1>
-
-<p align="center">
+  Vulcan Documentation &amp; Website<br>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-Vulcan%201.0-FF5722?style=flat&amp;labelColor=30363d" alt="Vulcan Framework License 1.0"
     /></a>
-</p>
+</h1>
 
 <p align="center">
   <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io">
