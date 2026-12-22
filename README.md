@@ -47,13 +47,23 @@ home for Vulcan’s growing documentation.
 
 ## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> About Vulcan
 
-**Vulcan** is a modular Rust framework for building HTTP services,
-command-line tools, desktop applications, and background workers.
+**Vulcan** is a modular Rust framework designed for building HTTP services,
+command-line tools, desktop applications, background workers, and other
+application types.
 
-Its architecture separates application logic from the interfaces that invoke it.
-For example, an HTTP endpoint and a command-line tool can call the same
-inventory service. Each adapter handles its own input and output, while the
-service applies the same stock rules in both cases.
+Its architecture is guided by the following principles.
+
+- **Rust First** – Embrace Rust's ownership model, type system, and idioms.
+- **Modularity** – Build independent, reusable, and composable components.
+- **Type Safety** – Express constraints and invariants through the type system.
+- **Memory Safety** – Prefer safe Rust and explicit ownership.
+- **Performance** – Minimize unnecessary allocations and runtime overhead.
+- **Explicitness** – Keep dependencies, behavior, and control flow visible.
+- **Portability** – Support multiple platforms and execution environments.
+- **Maintainability** – Preserve clear boundaries and predictable APIs.
+
+Vulcan combines layered architecture with ports and adapters to separate
+application logic from execution environments and external integrations.
 
 ## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Repository Purpose
 
