@@ -9,7 +9,7 @@
     /></a>
 </h1>
 
-<p align="center">
+<p>
   <a href="https://github.com/The-Vulcan-Framework/the-vulcan-framework.github.io">
     <img src="https://img.shields.io/github/created-at/The-Vulcan-Framework/the-vulcan-framework.github.io?style=flat&amp;logo=github&amp;label=created&amp;labelColor=30363d" alt="Repository creation date" />
   </a>
