@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="12 10 176 180"
+     role="img"
+     aria-labelledby="vulcan-core-title">
+  <title id="vulcan-core-title">Vulcan Core</title>
+
+  <style>
+    .primary {
+      fill: var(--vulcan-primary, #000000);
+    }
+
+    .accent {
+      fill: var(--vulcan-accent, #FF5722);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .primary {
+        fill: var(--vulcan-primary, #FFFFFF);
+      }
+    }
+  </style>
+
+  <path class="primary"
+        d="M100 10 178 55 145 74 100 48 55 74 22 55Z"
+  />
+  <path class="primary"
+        d="M12 72 45 91 45 132 90 158 90 190 12 145Z"
+  />
+  <path class="primary"
+        d="M188 72 155 91 155 132 110 158 110 190 188 145Z"
+  />
+  <path class="accent"
+        d="M100 65 137 100 100 137 63 100Z"
+  />
+</svg>
